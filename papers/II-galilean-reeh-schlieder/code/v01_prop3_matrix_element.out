@@ -1,0 +1,6 @@
+eps=1e-01  numeric=1.718106e-05-6.631913e-05j  predicted=1.723291e-05-6.647306e-05j  rel.err=2.37e-03
+eps=3e-02  numeric=1.550541e-06-5.981327e-06j  predicted=1.550962e-06-5.982575e-06j  rel.err=2.13e-04
+eps=1e-02  numeric=1.723239e-07-6.647152e-07j  predicted=1.723291e-07-6.647306e-07j  rel.err=2.37e-05
+min eig H: 0.0
+H Omega =0: True   H Om2 = E Om2: True
+<2|exp(-i tau Y/hbar)|1> vs -i tau lam/hbar at tau=1e-3: (-1.5816309988032196e-06-0.0007142837998067637j) (-0-0.0007142857142857144j)

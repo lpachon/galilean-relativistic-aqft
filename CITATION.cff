@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this material, please cite the manuscripts and this repository.
+title: "Galilean and relativistic algebraic QFT: manuscripts and supporting code"
+authors:
+  - family-names: "Pachón"
+    given-names: "Leonardo A."
+    affiliation: "guane Enterprises, R+D+I Unit, Medellín 050010, Colombia"
+version: "1.0.0"
+date-released: 2026-12-23
+doi: "10.5281/zenodo.25093698"
+repository-code: "https://github.com/lpachon/galilean-relativistic-aqft"
+license: Apache-2.0

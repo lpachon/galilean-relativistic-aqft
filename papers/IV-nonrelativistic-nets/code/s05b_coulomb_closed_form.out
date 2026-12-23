@@ -1,0 +1,26 @@
+geometry: rho=0.591040  xi0=3.383863  ell=2.000000  Lambda=3.650671
+(A) closed form: A(xi0) = 12.952639   jump: -4.068968 (xi0 form)  -4.068968 (Lambda form)  -4.068968 (local plane model)
+    recorded fits: A(xi0-) = 12.952565  A(xi0+) = 12.952563  A'(xi0-) = -0.00134  A'(xi0+) = -4.06709  jump = -4.06575
+    same fits applied to the closed form: A(xi0-) = 12.952639  A(xi0+) = 12.952636  A'(xi0-) = 0.00000  A'(xi0+) = -4.06845  jump = -4.06845
+    recorded minus closed-form fit (= quadrature error of s05): dA = -7.4e-05, -7.3e-05   dA' = -1.3e-03, 1.4e-03
+    (A) PASS
+(B) adaptive quadrature of A(xi) against the closed form
+    xi = 1.50  quadrature = 12.9526385900 (+- 7.5e-10)  closed form = 12.9526385900  difference = -3.55e-15
+    xi = 2.50  quadrature = 12.9526385900 (+- 1.3e-09)  closed form = 12.9526385900  difference = -5.33e-15
+    xi = 3.00  quadrature = 12.9526385900 (+- 1.6e-09)  closed form = 12.9526385900  difference = -5.33e-15
+    xi = 3.80  quadrature = 11.4598420605 (+- 1.2e-09)  closed form = 11.4598420605  difference = -1.78e-15
+    xi = 4.50  quadrature = 9.6098548409 (+- 7.6e-10)  closed form = 9.6098548409  difference = 1.78e-15
+    xi = 6.00  quadrature = 7.1538844578 (+- 5.9e-10)  closed form = 7.1538844578  difference = 0.00e+00
+    (B) PASS  (max |difference| = 5.33e-15; PASS if < 1e-7)
+(C) k^2 |F_C - F_reg| : V0 tabulated A (as s05), V1 closed-form A on the same grid, V2 closed form, split at xi0
+    k=  20.0  predicted 6.9719  (asymptotic factor 0.996873)  V0 6.9671 [recorded 6.9671] ratio 0.9993  (k^2|F_C| 22.9896 [rec 22.9896], k^2|F_reg| 20.5928 [rec 20.5928])  V1 6.9739 ratio 1.0003  V2 6.9736 ratio 1.0002
+    k=  40.0  predicted 11.3454  (asymptotic factor 0.999217)  V0 11.3243 [recorded 11.3243] ratio 0.9981  (k^2|F_C| 12.4806 [rec 12.4806], k^2|F_reg| 3.6294 [rec 3.6294])  V1 11.3427 ratio 0.9998  V2 11.3416 ratio 0.9997
+    k=  80.0  predicted 11.6480  (asymptotic factor 0.999804)  V0 11.5880 [recorded 11.5880] ratio 0.9949  (k^2|F_C| 10.9402 [rec 10.9402], k^2|F_reg| 3.1652 [rec 3.1652])  V1 11.6502 ratio 1.0002  V2 11.6457 ratio 0.9998
+    k= 160.0  predicted 11.6480  (asymptotic factor 0.999951)  V0 11.4199 [recorded 11.4199] ratio 0.9804  (k^2|F_C| 11.5162 [rec 11.5162], k^2|F_reg| 0.1450 [rec 0.1450])  V1 11.6655 ratio 1.0015  V2 11.6474 ratio 1.0000
+    (C) PASS  (PASS if |V2/(predicted*asymptotic factor) - 1| < 2e-3 at k = 80 and 160)
+(D) coefficient of t^2 e^{i ell^2/2t} (2 pi i t)^(-3/2) in K1, against 2/(ell*Lambda) = 0.273922
+    t=0.050  coefficient = 0.273203 -0.010861i   |I/leading - 1| = 3.974e-02   bound of the lemma = 7.978e-02
+    t=0.020  coefficient = 0.273806 -0.004367i   |I/leading - 1| = 1.595e-02   bound of the lemma = 3.191e-02
+    t=0.010  coefficient = 0.273893 -0.002185i   |I/leading - 1| = 7.977e-03   bound of the lemma = 1.596e-02
+    t=0.005  coefficient = 0.273915 -0.001093i   |I/leading - 1| = 3.989e-03   bound of the lemma = 7.978e-03
+    (D) PASS

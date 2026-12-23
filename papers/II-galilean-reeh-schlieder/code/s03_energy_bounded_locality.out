@@ -1,0 +1,17 @@
+t = 1.0: cone radius v t = 2.000; unfiltered |K| = (2 pi t)^(-3/2) = 6.349e-02 at every r
+    r - v t =   -1.0:  |K_t(r)| = 5.501e-02
+    r - v t =    0.0:  |K_t(r)| = 1.872e-02
+    r - v t =    2.0:  |K_t(r)| = 4.855e-03
+    r - v t =    5.0:  |K_t(r)| = 1.232e-03
+    r - v t =   10.0:  |K_t(r)| = 1.398e-04
+    r - v t =   20.0:  |K_t(r)| = 1.499e-05
+    r - v t =   40.0:  |K_t(r)| = 4.079e-07
+t = 3.0: cone radius v t = 6.000; unfiltered |K| = (2 pi t)^(-3/2) = 1.222e-02 at every r
+    r - v t =   -1.0:  |K_t(r)| = 5.469e-03
+    r - v t =    0.0:  |K_t(r)| = 3.150e-03
+    r - v t =    2.0:  |K_t(r)| = 1.385e-03
+    r - v t =    5.0:  |K_t(r)| = 6.411e-04
+    r - v t =   10.0:  |K_t(r)| = 1.377e-04
+    r - v t =   20.0:  |K_t(r)| = 1.084e-05
+    r - v t =   40.0:  |K_t(r)| = 4.895e-07
+s03_kernel_curve.dat: 220 points, r - v t from 1.60 to 52.00

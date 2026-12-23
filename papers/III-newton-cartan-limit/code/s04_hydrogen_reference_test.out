@@ -1,0 +1,31 @@
+Hydrogen reference of Table II (finite differences, step 2e-4, s04) against Green's formula (ODE)
+L2(dr) norms on [r_s(768) = 3.391e-06, 79.9]; the Green's-formula solution on a grid of step 2.5e-5
+
+  l=0  z=(-0.3+0.1j)   ||g|| = 0.734400   ||chi|| = 2.476598   chi(1) by Green's formula -1.7709565807+0.7910321642i
+     relative error of the reference at its grid points: 2.89e-08
+     relative error as used by test (A) (interpolated, constant on [r_s, h)): 3.74e-06
+     c=384  eps with the reference of the table 4.735734e-03   with Green's formula 4.735709e-03   relative change 5.17e-06   (printed 4.74e-03 and 4.74e-03)
+     c=768  eps with the reference of the table 1.667495e-03   with Green's formula 1.667436e-03   relative change 3.56e-05   (printed 1.67e-03 and 1.67e-03)
+
+  l=0  z=1j   ||g|| = 0.734400   ||chi|| = 0.582736   chi(1) by Green's formula -0.2377378322+0.2206377014i
+     relative error of the reference at its grid points: 7.85e-09
+     relative error as used by test (A) (interpolated, constant on [r_s, h)): 2.84e-06
+     c=384  eps with the reference of the table 2.676671e-04   with Green's formula 2.676593e-04   relative change 2.92e-05   (printed 2.68e-04 and 2.68e-04)
+     c=768  eps with the reference of the table 9.419782e-05   with Green's formula 9.416864e-05   relative change 3.10e-04   (printed 9.42e-05 and 9.42e-05)
+
+  l=1  z=(-0.3+0.1j)   ||g|| = 0.734400   ||chi|| = 1.858802   chi(1) by Green's formula 0.5985609501+0.1829250866i
+     relative error of the reference at its grid points: 2.67e-09
+     relative error as used by test (A) (interpolated, constant on [r_s, h)): 3.16e-09
+     c=384  eps with the reference of the table 3.810381e-05   with Green's formula 3.810222e-05   relative change 4.17e-05   (printed 3.81e-05 and 3.81e-05)
+     c=768  eps with the reference of the table 9.527007e-06   with Green's formula 9.525414e-06   relative change 1.67e-04   (printed 9.53e-06 and 9.53e-06)
+
+  l=1  z=1j   ||g|| = 0.734400   ||chi|| = 0.642990   chi(1) by Green's formula 0.0561098911+0.2760600463i
+     relative error of the reference at its grid points: 4.41e-09
+     relative error as used by test (A) (interpolated, constant on [r_s, h)): 5.16e-09
+     c=384  eps with the reference of the table 8.882162e-06   with Green's formula 8.884332e-06   relative change 2.44e-04   (printed 8.88e-06 and 8.88e-06)
+     c=768  eps with the reference of the table 2.218902e-06   with Green's formula 2.221069e-06   relative change 9.76e-04   (printed 2.22e-06 and 2.22e-06)
+
+largest relative error of the reference at its grid points: 2.9e-08 (l = 0, z = (-0.3+0.1j))  ->  'below 3e-8' of Appendix C: CONFIRMED
+largest relative change of the entries at alpha^-1 = 384 and 768: 9.8e-04 (l = 1, z = 1j, c = 768)  ->  'up to 1e-3' of Appendix C: CONFIRMED
+the three printed digits of these entries of Table II do not change: yes
+time: 30 s

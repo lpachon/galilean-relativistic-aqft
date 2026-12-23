@@ -1,0 +1,26 @@
+(1,0) quasi-bound poles of the massive scalar field on Schwarzschild, continued fraction in q
+# alpha  N  Re(w)/mu  Im(w)/mu  |dq(2N)|/|q|  -Im(w)/Gamma
+  0.04  40000  0.999188996383  -9.476398e-07  4.3e-18  1.1577
+  0.05  40000  0.998722634997  -3.095773e-06  1.2e-17  1.2399
+  0.07  40000  0.997440451369  -1.956857e-05  3.0e-17  1.4591
+  0.10  40000  0.994518336078  -1.534110e-04  2.1e-17  1.9282
+  0.14  40000  0.988393277298  -1.134095e-03  1.9e-16  2.6668
+  0.20  40000  0.975404196253  -7.436032e-03  1.8e-16  2.9779
+check against Table III, (1,0), alpha = 0.04: |d Re| = 2.7e-15, |d Im|/|Im| = 3.5e-08  (expected < 1e-13, < 1e-6)
+alpha = 0.20: mpmath (30 digits) w/mu = 0.97540419625261 -7.43603214e-03 i ; double differs by 2.6e-18
+alpha = 0.20 (c = 5):
+   w/mu = 0.975404196253 -7.4360e-03 i   [embedded in s04: 0.975404196253 -7.4360e-03 i ; |d Re| = 3.9e-13, |d Im|/|Im| = 4.3e-06]
+   resonance of P_c: z = -0.614895094 -1.859008e-01 i ;  of S_c: Re s = -0.608024, |Im s| = 1.8133e-01
+   Lorentzian fit of s04, part B (recorded; not used in the paper): centre -0.396943, HWHM 5.1641e-01 ;  relative differences: position 3.5e-01, width 1.8e+00, shift from E_1 = -1/2 2.0e+00
+alpha = 0.10: mpmath (30 digits) w/mu = 0.99451833607842 -1.53410961e-04 i ; double differs by 8.1e-19
+alpha = 0.10 (c = 10):
+   w/mu = 0.994518336078 -1.5341e-04 i   [embedded in s04: 0.994518336078 -1.5341e-04 i ; |d Re| = 4.2e-13, |d Im|/|Im| = 6.3e-06]
+   resonance of P_c: z = -0.548166392 -1.534110e-02 i ;  of S_c: Re s = -0.546665, |Im s| = 1.5257e-02
+   Lorentzian fit of s07: centre -0.546304, HWHM 1.5265e-02 ;  relative differences: position 6.6e-04, width 5.2e-04, shift from E_1 = -1/2 7.7e-03
+alpha = 0.05: mpmath (30 digits) w/mu = 0.99872263499731 -3.09577315e-06 i ; double differs by 3.7e-20
+alpha = 0.05 (c = 20):
+   w/mu = 0.998722634997 -3.0958e-06 i   [embedded in s04: 0.998722634997 -3.0958e-06 i ; |d Re| = 3.1e-13, |d Im|/|Im| = 8.7e-06]
+   resonance of P_c: z = -0.510946001 -1.238309e-03 i ;  of S_c: Re s = -0.510620, |Im s| = 1.2367e-03
+   Lorentzian fit of s07: centre -0.510618, HWHM 1.2367e-03 ;  relative differences: position 3.3e-06, width 2.2e-05, shift from E_1 = -1/2 1.6e-04
+controls replacing the last line of s03: alpha_{-1} = 0.0 (must be 0);  gamma_0 = 0.8403+0.3465i (not 0, unused);  |gamma_1| = 0.0385  vs 4 alpha^2 = 0.0400 (near-termination at the hydrogenic level)
+Statements of paper III supported: Re s, |Im s| = -0.546665, 1.5257e-2 (c = 10) and -0.510620, 1.2367e-3 (c = 20); agreement with the Lorentzians to 0.1% in position and width.

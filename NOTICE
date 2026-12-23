@@ -1,0 +1,6 @@
+Galilean and relativistic algebraic QFT: manuscripts and supporting code
+Copyright 2026 Leonardo A. Pachón
+
+The code (the `code/` folders, the `Makefile` and the `run.sh` scripts) is licensed under
+the Apache License, Version 2.0, in `LICENSE`. The text and figures of the manuscripts in `papers/` and the README files are licensed under CC BY 4.0,
+in `LICENSE-text`.

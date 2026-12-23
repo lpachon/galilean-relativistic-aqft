@@ -1,0 +1,5 @@
+(B) spectral density of J_c g for S_c near E_1 = -1/2 (s-wave), limiting absorption
+  |<u_1s, g>|^2 (weight expected in the Lorentzian, c -> inf) = 2.980613e-01
+  c= 5.0 alpha=0.20 | Lorentzian fit: centre -0.396943  HWHM 5.1641e-01  weight 1.3437e+00 | continued fraction: Re s -0.608024  |Im s| 1.8133e-01 | hydrogen E_1 = -0.5
+  c=10.0 alpha=0.10 | Lorentzian fit: centre -0.546304  HWHM 1.5265e-02  weight 2.7254e-01 | continued fraction: Re s -0.546665  |Im s| 1.5257e-02 | hydrogen E_1 = -0.5
+  c=20.0 alpha=0.05 | Lorentzian fit: centre -0.510618  HWHM 1.2367e-03  weight 2.9244e-01 | continued fraction: Re s -0.510620  |Im s| 1.2367e-03 | hydrogen E_1 = -0.5

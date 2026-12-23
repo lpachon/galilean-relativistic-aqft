@@ -1,0 +1,14 @@
+# LaTeX build products (make pdf writes them to papers/*/build/)
+build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*Notes.bib
+# Python
+__pycache__/
+.venv/
+.DS_Store

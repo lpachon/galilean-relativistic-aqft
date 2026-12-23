@@ -1,0 +1,24 @@
+geometry: |x|=|y|=1, angle 0.6 rad, rho=|x-y|=0.591040, xi0=(|x|+|y|)/rho=3.383863
+(a) kink of A(xi) at xi0: one-sided quadratic fits on |xi - xi0| in [0.004, 0.04]
+   Coulomb: A(xi0-)=12.952565 A(xi0+)=12.952563  A'(xi0-)=-0.00134 A'(xi0+)=-4.06709  jump=-4.06575
+   erf-regularized (core 0.05): A(xi0-)=12.767107 A(xi0+)=12.767130  A'(xi0-)=-1.97617 A'(xi0+)=-1.98309  jump=-0.00692
+   predicted jump (local plane model, point singularity 1/|z|): -4.06897
+   => predicted diffracted amplitude  k^2 |F_diffr| -> |jump|/rho^2 = 11.6480
+(b) diffracted component of F(k) = int_1^Xi e^{i k rho xi} A(xi) dxi at frequency rho*xi0
+  Coulomb:
+     k=  20.0  |F_diffr(k)| = 5.747e-02   k^2 |F| = 22.9896
+     k=  40.0  |F_diffr(k)| = 7.800e-03   k^2 |F| = 12.4806
+     k=  80.0  |F_diffr(k)| = 1.709e-03   k^2 |F| = 10.9402
+     k= 160.0  |F_diffr(k)| = 4.499e-04   k^2 |F| = 11.5162
+     fitted power: |F_diffr| ~ k^-2.32  (Coulomb prediction: -2; smooth potential: faster than any power)
+  erf-regularized:
+     k=  20.0  |F_diffr(k)| = 5.148e-02   k^2 |F| = 20.5928
+     k=  40.0  |F_diffr(k)| = 2.268e-03   k^2 |F| = 3.6294
+     k=  80.0  |F_diffr(k)| = 4.946e-04   k^2 |F| = 3.1652
+     k= 160.0  |F_diffr(k)| = 5.663e-06   k^2 |F| = 0.1450
+     fitted power: |F_diffr| ~ k^-4.16  (Coulomb prediction: -2; smooth potential: faster than any power)
+(d) difference of the two windowed integrals (no window background) against the prediction
+     k=  20.0  k^2 |F_C - F_reg| = 6.9671   predicted 6.9719   ratio 0.9993
+     k=  40.0  k^2 |F_C - F_reg| = 11.3243   predicted 11.3454   ratio 0.9981
+     k=  80.0  k^2 |F_C - F_reg| = 11.5880   predicted 11.6480   ratio 0.9949
+     k= 160.0  k^2 |F_C - F_reg| = 11.4199   predicted 11.6480   ratio 0.9804

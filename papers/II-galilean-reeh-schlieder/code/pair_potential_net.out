@@ -1,0 +1,12 @@
+[repulsive V = 2 exp(-r^2)]
+   (1) ||U^-1 H U psi - (H + vP + Mv^2/2) psi|| / ||H psi|| = 2.49e-14
+   (2) ||[V, U(v)] psi|| = 7.46e-16
+   (3) inf spec of h_rel (sector N=2, P=0) = 0.00639  ->  E(2) = 0.00000;  H + E(2) >= 0 on N=2 by the definition of E(2) (not tested)
+[attractive V = -3 exp(-r^2)]
+   (1) ||U^-1 H U psi - (H + vP + Mv^2/2) psi|| / ||H psi|| = 2.45e-14
+   (2) ||[V, U(v)] psi|| = 1.25e-15
+   (3) inf spec of h_rel (sector N=2, P=0) = -1.64147  ->  E(2) = 1.64147;  H + E(2) >= 0 on N=2 by the definition of E(2) (not tested)
+
+Illustration only: in this discretized model of two particles in one dimension the boost identity (1) and
+[V, U(v)] = 0 (2) hold to rounding error, and E(2) is computed for the two potentials.
+Proposition 1 (three dimensions, all n, class (V)) rests on its proof, not on this script.

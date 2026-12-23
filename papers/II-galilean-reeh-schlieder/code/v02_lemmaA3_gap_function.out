@@ -1,0 +1,37 @@
+R=1.0,a=1.0: min(Re w-|Im z|)=2.66e-07, identity err=5.7e-14, min(|w+1|-max(1,|w|))=4.42e-02
+   sup |Phi|(1+|z|)^4 e^{2a|y|} = 2.822
+   max|u1| on (-R,R): 9.184527144301047e-16
+   branch check x>R: True  conj: True
+   k/a=-3.00  |hat u1|=9.895e-02
+   k/a=-2.00  |hat u1|=4.930e-02
+   k/a=-1.20  |hat u1|=5.248e-03
+   k/a=-0.99  |hat u1|=6.259e-13
+   k/a=-0.50  |hat u1|=1.261e-14
+   k/a=+0.00  |hat u1|=3.295e-15
+   k/a=+0.50  |hat u1|=1.289e-15
+   k/a=+1.50  |hat u1|=1.299e-15
+   k/a=+2.50  |hat u1|=1.261e-14
+   k/a=+2.99  |hat u1|=6.259e-13
+   k/a=+3.20  |hat u1|=5.248e-03
+   k/a=+4.00  |hat u1|=4.930e-02
+   k/a=+6.00  |hat u1|=2.745e-02
+   ||u1||_2 = 0.106622
+R=2.0,a=0.7: min(Re w-|Im z|)=6.48e-06, identity err=5.7e-14, min(|w+1|-max(1,|w|))=5.15e-02
+   sup |Phi|(1+|z|)^4 e^{2a|y|} = 7.087
+   max|u1| on (-R,R): 4.572715311003592e-15
+   branch check x>R: True  conj: True
+   k/a=-3.00  |hat u1|=5.248e-02
+   k/a=-2.00  |hat u1|=2.314e-02
+   k/a=-1.20  |hat u1|=1.931e-03
+   k/a=-0.99  |hat u1|=4.443e-13
+   k/a=-0.50  |hat u1|=1.730e-14
+   k/a=+0.00  |hat u1|=6.121e-15
+   k/a=+0.50  |hat u1|=3.311e-17
+   k/a=+1.50  |hat u1|=3.341e-17
+   k/a=+2.50  |hat u1|=1.731e-14
+   k/a=+2.99  |hat u1|=4.443e-13
+   k/a=+3.20  |hat u1|=1.931e-03
+   k/a=+4.00  |hat u1|=2.314e-02
+   k/a=+6.00  |hat u1|=3.147e-02
+   ||u1||_2 = 0.087989
+v02_gap_transform.dat: 141 points, k/a from -6 to 8; largest |hat u1| on the grid inside (-a,3a): 6.2e-10

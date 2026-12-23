@@ -1,0 +1,13 @@
+common factor removed: 1
+A (u) = q**2*u**3 - 2*q**2*u**2 + q**2*u
+B (u) = -4*I*q**2*w + q**2 + u**2*(-2*q**3 - 4*I*q**2*w + 3*q**2 + 2*q*w**2) + u*(6*q**3 + 8*I*q**2*w - 4*q**2 - 2*q*w**2)
+C (u) = -l**2*q**2 - l*q**2 - 4*q**4 - 12*I*q**3*w + 3*q**3 + 12*q**2*w**2 + 4*I*q**2*w - q**2 + 4*I*q*w**3 - q*w**2 + u*(q**4 + 4*I*q**3*w - 2*q**3 - 6*q**2*w**2 - 4*I*q**2*w + q**2 - 4*I*q*w**3 + 2*q*w**2 + w**4)
+degrees: 3 2 1
+nonzero shifts (coefficient of a_{k+s} in [u^k]): [-1, 0, 1]
+  s=-1 : (-k*q + q**2 + 2*I*q*w - w**2)**2
+  s=+0 : -q*(2*k**2*q - 6*k*q**2 - 8*I*k*q*w + 2*k*q + 2*k*w**2 + l**2*q + l*q + 4*q**3 + 12*I*q**2*w - 3*q**2 - 12*q*w**2 - 4*I*q*w + q - 4*I*w**3 + w**2)
+  s=+1 : -I*q**2*(k + 1)*(I*k + 4*w + I)
+written s03_leaver_coeffs.txt
+indicial polynomial at u=0: -I*q**2*rho*(I*rho + 4*w)
+alpha_{-1} (must be 0: the series starts at a_0, with a_{-1} := 0): 0
+gamma_k = (-k*q + q**2 + 2*I*q*w - w**2)**2 ; gamma_0 = (q + I*w)**4 need not vanish and is never used

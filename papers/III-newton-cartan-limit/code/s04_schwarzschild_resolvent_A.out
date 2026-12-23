@@ -1,0 +1,41 @@
+(A) eps(c) = ||J_c^*(S_c - z)^-1 J_c g - (H_S - z)^-1 g|| / ||g||   (Friedrichs H_S)
+  l=0  z=(-0.3+0.1j)
+     c=  3.0  r_s=2.22e-01  eps=4.8350e+00  (horizon tail share 2.93e+00)
+     c=  6.0  r_s=5.56e-02  eps=3.3677e+00  (horizon tail share 2.58e+00)  local rate c^-0.522
+     c= 12.0  r_s=1.39e-02  eps=1.1633e+00  (horizon tail share 9.76e-01)  local rate c^-1.533
+     c= 24.0  r_s=3.47e-03  eps=3.5252e-01  (horizon tail share 3.17e-01)  local rate c^-1.722
+     c= 48.0  r_s=8.68e-04  eps=1.1454e-01  (horizon tail share 1.08e-01)  local rate c^-1.622
+     c= 96.0  r_s=2.17e-04  eps=3.8922e-02  (horizon tail share 3.78e-02)  local rate c^-1.557
+     c=192.0  r_s=5.43e-05  eps=1.3511e-02  (horizon tail share 1.33e-02)  local rate c^-1.526
+     c=384.0  r_s=1.36e-05  eps=4.7357e-03  (horizon tail share 4.70e-03)  local rate c^-1.512
+     c=768.0  r_s=3.39e-06  eps=1.6675e-03  (horizon tail share 1.66e-03)  local rate c^-1.506
+  l=0  z=1j
+     c=  3.0  r_s=2.22e-01  eps=3.0539e-01  (horizon tail share 2.10e-02)
+     c=  6.0  r_s=5.56e-02  eps=2.1040e-01  (horizon tail share 1.17e-01)  local rate c^-0.537
+     c= 12.0  r_s=1.39e-02  eps=7.0651e-02  (horizon tail share 5.54e-02)  local rate c^-1.574
+     c= 24.0  r_s=3.47e-03  eps=2.0506e-02  (horizon tail share 1.80e-02)  local rate c^-1.785
+     c= 48.0  r_s=8.68e-04  eps=6.5526e-03  (horizon tail share 6.12e-03)  local rate c^-1.646
+     c= 96.0  r_s=2.17e-04  eps=2.2107e-03  (horizon tail share 2.13e-03)  local rate c^-1.568
+     c=192.0  r_s=5.43e-05  eps=7.6483e-04  (horizon tail share 7.51e-04)  local rate c^-1.531
+     c=384.0  r_s=1.36e-05  eps=2.6767e-04  (horizon tail share 2.65e-04)  local rate c^-1.515
+     c=768.0  r_s=3.39e-06  eps=9.4198e-05  (horizon tail share 9.37e-05)  local rate c^-1.507
+  l=1  z=(-0.3+0.1j)
+     c=  3.0  r_s=2.22e-01  eps=1.1146e+00  (horizon tail share 4.74e-01)
+     c=  6.0  r_s=5.56e-02  eps=1.7045e-01  (horizon tail share 1.93e-02)  local rate c^-2.709
+     c= 12.0  r_s=1.39e-02  eps=3.9790e-02  (horizon tail share 1.20e-03)  local rate c^-2.099
+     c= 24.0  r_s=3.47e-03  eps=9.8006e-03  (horizon tail share 9.45e-05)  local rate c^-2.021
+     c= 48.0  r_s=8.68e-04  eps=2.4413e-03  (horizon tail share 8.08e-06)  local rate c^-2.005
+     c= 96.0  r_s=2.17e-04  eps=6.0981e-04  (horizon tail share 7.08e-07)  local rate c^-2.001
+     c=192.0  r_s=5.43e-05  eps=1.5242e-04  (horizon tail share 6.24e-08)  local rate c^-2.000
+     c=384.0  r_s=1.36e-05  eps=3.8104e-05  (horizon tail share 5.51e-09)  local rate c^-2.000
+     c=768.0  r_s=3.39e-06  eps=9.5270e-06  (horizon tail share 4.87e-10)  local rate c^-2.000
+  l=1  z=1j
+     c=  3.0  r_s=2.22e-01  eps=1.7531e-01  (horizon tail share 7.41e-03)
+     c=  6.0  r_s=5.56e-02  eps=3.7864e-02  (horizon tail share 2.24e-03)  local rate c^-2.211
+     c= 12.0  r_s=1.39e-02  eps=9.1794e-03  (horizon tail share 1.73e-04)  local rate c^-2.044
+     c= 24.0  r_s=3.47e-03  eps=2.2795e-03  (horizon tail share 1.41e-05)  local rate c^-2.010
+     c= 48.0  r_s=8.68e-04  eps=5.6893e-04  (horizon tail share 1.21e-06)  local rate c^-2.002
+     c= 96.0  r_s=2.17e-04  eps=1.4217e-04  (horizon tail share 1.06e-07)  local rate c^-2.001
+     c=192.0  r_s=5.43e-05  eps=3.5536e-05  (horizon tail share 9.36e-09)  local rate c^-2.000
+     c=384.0  r_s=1.36e-05  eps=8.8822e-06  (horizon tail share 8.27e-10)  local rate c^-2.000
+     c=768.0  r_s=3.39e-06  eps=2.2189e-06  (horizon tail share 7.31e-11)  local rate c^-2.001

@@ -1,0 +1,32 @@
+s07: spectral density of J_c g for S_c near E_1 (s-wave); ||g||^2 = 0.539344, |<u_1s,g>|^2 = 0.298061
+grid of Table II: 160 points per wavelength, step <= 5e-04;  default grid of s04 (B): 40, 2e-03
+
+c = 10 (alpha = 0.1): window [-0.62, -0.47], 301 points, step 5.0e-04 = 0.033 half-widths
+  start values from the data: E0 = -0.546500, gam = 1.5000e-02, A = 2.6791e-01, B = C = 0
+  FIT (Table-II grid):  centre -0.546304   HWHM 1.5265e-02   weight 2.7254e-01   B 2.109e-03   C 7.392e-01
+  RESIDUALS: max|res|/peak = 4.56e-03   rms/peak = 2.93e-03   max|res|/density = 1.16e-01   (min density 2.052e-01)
+  START VALUES displaced by one or two half-widths, widths x0.5, x2, x3: max |d centre| = 1.4e-10, max |d HWHM|/HWHM = 1.4e-08
+  HALF WINDOW (148 points): centre -0.546400   HWHM 1.5260e-02   weight 2.7244e-01
+  NO BACKGROUND: centre -0.546213   HWHM 1.5286e-02   weight 2.7291e-01   max|res|/peak 7.64e-03
+  WITH DISPERSIVE TERM: centre -0.546665   HWHM 1.5257e-02   weight 2.7226e-01   D/A 2.993e-02   max|res|/peak 3.24e-06
+  WITH DISPERSIVE TERM vs POLE (s03e, unrounded): relative differences: position 3.2e-08, width 9.5e-06, shift from E_1 3.7e-07
+  DEFAULT GRID OF s04 (40, 2e-3): max |rho_40 - rho_160|/peak = 2.2e-13, max relative = 2.3e-13; fit: centre -0.546304   HWHM 1.5265e-02   weight 2.7254e-01
+  PAPER: centre -0.546304, HWHM 1.5265e-02, weight 0.273  ->  reproduced to the printed digits
+  POLE (s03e, unrounded): Re s -0.5466651369, |Im s| 1.52570014e-02;  relative differences: position 6.60e-04, width 5.53e-04, shift from E_1 7.73e-03
+  -> '0.1%' of the paper, in position and width, and the shift from E_1 to 0.8%: CONFIRMED
+
+c = 20 (alpha = 0.05): window [-0.516, -0.5052], 271 points, step 4.0e-05 = 0.032 half-widths
+  start values from the data: E0 = -0.510600, gam = 1.2200e-03, A = 2.8842e-01, B = C = 0
+  FIT (Table-II grid):  centre -0.510618   HWHM 1.2367e-03   weight 2.9244e-01   B -4.370e-05   C 1.002e+01
+  RESIDUALS: max|res|/peak = 2.93e-04   rms/peak = 1.93e-04   max|res|/density = 5.87e-03   (min density 3.743e+00)
+  START VALUES displaced by one or two half-widths, widths x0.5, x2, x3: max |d centre| = 1.5e-11, max |d HWHM|/HWHM = 3.2e-08
+  HALF WINDOW (134 points): centre -0.510618   HWHM 1.2367e-03   weight 2.9243e-01
+  NO BACKGROUND: centre -0.510617   HWHM 1.2367e-03   weight 2.9244e-01   max|res|/peak 5.34e-04
+  WITH DISPERSIVE TERM: centre -0.510620   HWHM 1.2367e-03   weight 2.9243e-01   D/A 2.120e-03   max|res|/peak 4.12e-11
+  WITH DISPERSIVE TERM vs POLE (s03e, unrounded): relative differences: position 4.8e-12, width 1.6e-09, shift from E_1 2.3e-10
+  DEFAULT GRID OF s04 (40, 2e-3): max |rho_40 - rho_160|/peak = 2.1e-15, max relative = 2.2e-15; fit: centre -0.510618   HWHM 1.2367e-03   weight 2.9244e-01
+  PAPER: centre -0.510618, HWHM 1.2367e-03, weight 0.292  ->  reproduced to the printed digits
+  POLE (s03e, unrounded): Re s -0.5106196707, |Im s| 1.23672749e-03;  relative differences: position 3.90e-06, width 7.25e-06, shift from E_1 1.87e-04
+  -> '0.1%' of the paper, in position and width, and the shift from E_1 to 2e-4: CONFIRMED
+
+OVERALL: the numbers of Sec. IV B and Sec. IV C are reproduced without input from the continued fraction
